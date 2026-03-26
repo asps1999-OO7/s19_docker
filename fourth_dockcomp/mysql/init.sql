@@ -1,0 +1,12 @@
+USE demodb;
+
+CREATE TABLE users (
+    id INT AUTO_INCREMENT PRIMARY KEY,
+    city VARCHAR(255) NOT NULL,
+    temp FLOAT NOT NULL UNIQUE
+);
+
+
+
+
+
